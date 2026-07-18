@@ -1,0 +1,15 @@
+{
+  "name": "mindquizz-ws-server",
+  "version": "1.0.0",
+  "description": "Serveur WebSocket temps réel pour le mode Battle Royale de MIND QUIZZ",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
